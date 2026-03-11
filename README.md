@@ -1,20 +1,165 @@
-Brazilian E-Commerce Sales Analytics Dashboard
-Project Overview
+**📊 Brazilian E-Commerce Sales Analytics Dashboard**
 
-This project analyzes the Brazilian E-Commerce dataset from Olist to generate business insights related to sales performance, customer behavior, seller performance, delivery efficiency, and product reviews.
+An end-to-end data analytics project analyzing Brazilian e-commerce sales data using PostgreSQL and Power BI.
+The project integrates multiple datasets to uncover insights on sales performance, customer behavior, seller efficiency, logistics performance, and review sentiment.
 
-An end-to-end data analytics pipeline was built using PostgreSQL for data modeling and Power BI for interactive dashboards. The project integrates multiple datasets and applies advanced DAX measures and BI views to support data-driven decision making.
+**🚀 Project Highlights**
 
-The dashboard provides key business metrics such as Revenue, Orders, Customers, Average Order Value (AOV), Delivery Performance, and Review Sentiment Analysis.
+✔ Built an analytics pipeline from raw CSV data → PostgreSQL → Power BI dashboards
+✔ Processed 100K+ e-commerce orders from the Olist dataset
+✔ Created optimized BI views and indexes for fast analytical queries
+✔ Developed interactive dashboards using DirectQuery and advanced DAX metrics
 
-Dataset
+**🧰 Tech Stack**
+Category	Tools
+Database	PostgreSQL
+Query Language	SQL
+Visualization	Power BI
+Analytics	DAX
+Data Source	Kaggle Olist Dataset
+Data Connection	DirectQuery
 
-Source: Brazilian E-Commerce Public Dataset by Olist
+📂** Project Architecture**
+Kaggle Dataset (CSV)
+        │
+        ▼
+PostgreSQL Database
+(Data Modeling + Indexing)
+        │
+        ▼
+BI Views (Optimized Analytics Layer)
+        │
+        ▼
+Power BI (DirectQuery)
+        │
+        ▼
+Interactive Sales Analytics Dashboard
 
-Dataset Link:
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+**📊 Dashboard Insights**
 
-The dataset contains 100K+ orders with information about:
+The Power BI dashboard provides insights across multiple business dimensions.
+
+**💰 Sales Overview**
+
+Revenue
+
+GMV
+
+Orders
+
+Average Order Value (AOV)
+
+Revenue Growth (YoY)
+
+Rolling 30-day revenue
+
+**🛍 Product Analytics**
+
+Revenue by product category
+
+Top performing products
+
+Product sales distribution
+
+**👥 Customer Analytics**
+
+Unique customers
+
+Customer geographic distribution
+
+Orders per customer
+
+**🚚 Logistics Performance**
+
+Average delivery time
+
+On-time delivery rate
+
+Late delivery percentage
+
+**⭐ Reviews & Sentiment**
+
+Average rating
+
+Positive / Neutral / Negative review distribution
+
+**🏪 Seller Performance**
+
+Total sellers
+
+Revenue per seller
+
+Seller contribution analysis
+
+**📈 Key Business Metrics**
+Metric	Description
+Revenue	Total sales value
+GMV	Gross Merchandise Value
+AOV	Average Order Value
+Orders	Total distinct orders
+Customers	Unique buyers
+On-time %	Percentage of orders delivered on time
+Review Sentiment	Positive / Neutral / Negative classification
+**🧠 Important DAX Measures**
+
+Examples of analytical calculations used in the dashboard:
+
+Revenue
+
+GMV
+
+Orders
+
+Customers
+
+Average Order Value (AOV)
+
+Revenue YTD
+
+Revenue Last Year
+
+YoY Growth
+
+Rolling 30 Day Revenue
+
+On-time Delivery %
+
+Review Sentiment %
+
+**🗂 Project Structure**
+Brazilian-E-Commerce-Sales-Analytics-Dashboard
+│
+├── data_model
+│   └── dim_date.sql
+│
+├── dax
+│   └── measures.dax
+│
+├── images
+│   ├── dashboard_overview.png
+│   ├── sales_page.png
+│   └── logistics_page.png
+│
+├── powerbi
+│   └── ecommerce_dashboard.pbix
+│
+├── sql
+│   ├── 01_create_tables.sql
+│   ├── 02_copy_csv.sql
+│   ├── 03_foreign_keys.sql
+│   ├── 04_indexes.sql
+│   └── 05_bi_views.sql
+│
+├── dataset_link.txt
+├── README.md
+└── LICENSE
+**📦 Dataset**
+
+Source: Olist Brazilian E-Commerce Dataset
+
+🔗 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+Dataset includes:
 
 Customers
 
@@ -28,228 +173,31 @@ Payments
 
 Reviews
 
-Geolocation
+Geolocation data
 
-Tech Stack
+Total records: 100K+ orders
 
-PostgreSQL – Data storage, schema design, indexing, BI views
+**⚙️ How to Run the Project**
 
-SQL – Data transformation and analytics queries
+1️⃣ Download the dataset from Kaggle
+2️⃣ Create a PostgreSQL database
+3️⃣ Run SQL scripts to create tables
+4️⃣ Import CSV files into PostgreSQL
+5️⃣ Execute BI view scripts
+6️⃣ Open Power BI file
+7️⃣ Connect to PostgreSQL using DirectQuery
 
-Power BI – Interactive dashboard creation
+**🔮 Future Improvements**
 
-DAX – Analytical measures and KPI calculations
+Deploy dashboard on Power BI Service
 
-DirectQuery – Live connection between Power BI and PostgreSQL
-Data Pipeline Architecture
-Kaggle Dataset (CSV Files)
-        ↓
-PostgreSQL Database
-        ↓
-Data Cleaning & BI Views
-        ↓
-Power BI (DirectQuery)
-        ↓
-Interactive Analytics Dashboard
-Database Design
+Implement automated ETL pipeline
 
-The PostgreSQL database integrates multiple relational tables including:
+Add sales forecasting models
 
-customers
-
-orders
-
-order_items
-
-products
-
-sellers
-
-payments
-
-reviews
-
-geolocation
-
-category_translation
-
-Indexes were created on important columns such as:
-
-order_id
-
-customer_id
-
-product_id
-
-seller_id
-
-purchase_timestamp
-
-This improves query performance for analytical workloads.
-
-Key BI Views
-
-A central fact table view (bi_fact_sales) was created by joining multiple datasets.
-This optimized view powers all analytics in Power BI.
-
-Key fields included:
-
-order information
-
-product category
-
-seller details
-
-payment information
-
-review score
-
-delivery time metrics
-
-logistics performance indicators
-
-Power BI Dashboard
-
-The Power BI report contains multiple analytical pages:
-
-Sales Overview
-
-Revenue
-
-Orders
-
-GMV
-
-AOV
-
-YoY Revenue Growth
-
-Rolling 30-day Revenue
-
-Product Analytics
-
-Top performing product categories
-
-Revenue by category
-
-Product sales distribution
-
-Customer Analytics
-
-Unique customers
-
-Orders per customer
-
-Customer distribution by region
-
-Seller Performance
-
-Total sellers
-
-Revenue per seller
-
-Seller contribution analysis
-
-Logistics & Delivery
-
-Average delivery days
-
-Late delivery percentage
-
-On-time delivery rate
-
-Reviews & Sentiment
-
-Average review rating
-
-Positive / Neutral / Negative review distribution
-
-Key DAX Measures
-
-Some of the important analytical metrics implemented using DAX include:
-
-Revenue
-
-GMV
-
-Orders
-
-Customers
-
-Average Order Value (AOV)
-
-Items per Order
-
-Revenue YTD
-
-Revenue Last Year
-
-Year-over-Year Growth
-
-Rolling 30 Day Revenue
-
-On-time Delivery %
-
-Review Sentiment %
-
-Dashboard Features
-
-KPI cards for business metrics
-
-Drill-through analysis for category-level insights
-
-Time intelligence analysis (YTD, YoY, Rolling revenue)
-
-Customer and seller performance analysis
-
-Delivery performance and logistics insights
-
-Review sentiment analysis
-Project Structure
-ecommerce-sales-analytics
-│
-├── images
-├── powerbi
-│   └── ecommerce_dashboard.pbix
-│
-├── sql
-│   ├── create_tables.sql
-│   ├── copy_csv.sql
-│   ├── foreign_keys.sql
-│   ├── indexes.sql
-│   └── bi_views.sql
-│
-├── dax
-│   └── measures.dax
-│
-├── dataset_link.txt
-
-How to Run the Project
-
-Download the dataset from Kaggle.
-
-Create a PostgreSQL database.
-
-Execute SQL scripts to create tables and indexes.
-
-Import CSV files into PostgreSQL.
-
-Run BI view scripts.
-
-Open the Power BI file.
-
-Connect Power BI to PostgreSQL using DirectQuery.
-Future Improvements
-
-Deploy dashboard to Power BI Service
-
-Add automated ETL pipeline
-
-Implement advanced forecasting models
-
-Build customer segmentation analysis
-Author
+Perform customer segmentation analysis
+👨‍💻 Author
 
 Yash Pratap Rai
 
-Data Analytics | Machine Learning | AI Projects
+💼 Data Analytics | Machine Learning | AI Projects
